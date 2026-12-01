@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://kekehoe.github.io/Cuci-Helm-Tiara/sitemap.xml
