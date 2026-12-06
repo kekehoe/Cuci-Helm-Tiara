@@ -24,39 +24,38 @@ table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13px;backgro
 th{background:#d4af37;color:#000;padding:10px;text-align:left}
 td{padding:10px;border-bottom:1px solid #333}
 .del{background:#ff4444;color:#fff;border:none;padding:6px 10px;border-radius:8px;width:auto}
+.edit{background:#d4af37;color:#000;border:none;padding:6px 10px;border-radius:8px;width:auto;margin-right:4px}
 .small{font-size:12px;color:#aaa;text-align:center;margin-top:10px}
 </style>
 </head>
 <body>
-<div class="header">
-<h1>✨ CUCI HELM TIARA ✨</h1>
-<p>Depok • Buku Kas Cuci Helm • 2026</p>
-</div>
+<div class="header"><h1>✨ CUCI HELM TIARA ✨</h1><p>Depok • Buku Kas Elegan • Hari Ini</p></div>
 <div class="cards">
 <div class="card"><small>UANG MASUK</small><b class="green" id="masuk">Rp 0</b></div>
 <div class="card"><small>MODAL</small><b class="red" id="modal">Rp 0</b></div>
 <div class="card"><small>UNTUNG BERSIH</small><b class="gold" id="untung">Rp 0</b></div>
 </div>
 <div class="form">
-<h3>+ Tambah Pelanggan / Modal</h3>
+<h3 id="judulForm">+ Tambah Pelanggan / Modal</h3>
 <label>Tanggal</label><input type="date" id="tgl">
 <label>Nama Pelanggan / Keperluan</label><input type="text" id="nama" placeholder="cth: Budi / Beli Sabun">
 <label>Jenis</label>
 <select id="jenis"><option value="masuk">Pelanggan - Uang Masuk</option><option value="keluar">Modal - Uang Keluar</option></select>
 <label>Jumlah (Rp)</label><input type="number" id="jumlah" placeholder="cth: 35000">
-<button onclick="tambah()">SIMPAN & HITUNG OTOMATIS</button>
+<button id="btnSimpan" onclick="tambah()">SIMPAN & HITUNG OTOMATIS</button>
 </div>
 <table><thead><tr><th>Tanggal</th><th>Nama</th><th>Jumlah</th><th></th></tr></thead><tbody id="list"></tbody></table>
 <p class="small">Data tersimpan otomatis di HP ini • Buatan khusus untuk Tiara</p>
 <script>
 let data = JSON.parse(localStorage.getItem('tiara_kas')||'[]');
+let editIndex = -1;
 document.getElementById('tgl').valueAsDate = new Date();
 function rp(n){return 'Rp '+n.toLocaleString('id-ID')}
 function render(){
   let m=0,k=0,html='';
   data.forEach((d,i)=>{
     if(d.jenis=='masuk') m+=d.jumlah; else k+=d.jumlah;
-    html+=`<tr><td>${d.tgl}</td><td>${d.nama}<br><small style="color:${d.jenis=='masuk'?'#2ecc71':'#ff6b6b'}">${d.jenis=='masuk'?'Masuk':'Modal'}</small></td><td>${rp(d.jumlah)}</td><td><button class="del" onclick="hapus(${i})">x</button></td></tr>`;
+    html+=`<tr><td>${d.tgl}</td><td>${d.nama}<br><small style="color:${d.jenis=='masuk'?'#2ecc71':'#ff6b6b'}">${d.jenis=='masuk'?'Masuk':'Modal'}</small></td><td>${rp(d.jumlah)}</td><td><button class="edit" onclick="editData(${i})">Edit</button><button class="del" onclick="hapus(${i})">x</button></td></tr>`;
   });
   document.getElementById('list').innerHTML = html || '<tr><td colspan="4" style="text-align:center;color:#888">Belum ada data hari ini</td></tr>';
   document.getElementById('masuk').innerText=rp(m);
@@ -66,10 +65,23 @@ function render(){
 function tambah(){
   let n=document.getElementById('nama').value, j=parseInt(document.getElementById('jumlah').value);
   if(!n||!j) return alert('Isi nama & jumlah dulu ya');
-  data.unshift({tgl:document.getElementById('tgl').value,nama:n,jenis:document.getElementById('jenis').value,jumlah:j});
+  let obj={tgl:document.getElementById('tgl').value,nama:n,jenis:document.getElementById('jenis').value,jumlah:j};
+  if(editIndex>=0){ data[editIndex]=obj; editIndex=-1; document.getElementById('judulForm').innerText='+ Tambah Pelanggan / Modal'; document.getElementById('btnSimpan').innerText='SIMPAN & HITUNG OTOMATIS'; }
+  else { data.unshift(obj); }
   localStorage.setItem('tiara_kas',JSON.stringify(data));
   document.getElementById('nama').value='';document.getElementById('jumlah').value='';
   render();
+}
+function editData(i){
+  let d=data[i];
+  document.getElementById('tgl').value=d.tgl;
+  document.getElementById('nama').value=d.nama;
+  document.getElementById('jenis').value=d.jenis;
+  document.getElementById('jumlah').value=d.jumlah;
+  editIndex=i;
+  document.getElementById('judulForm').innerText='✏️ Lagi Edit: '+d.nama;
+  document.getElementById('btnSimpan').innerText='UPDATE / SIMPAN PERUBAHAN';
+  window.scrollTo({top:0,behavior:'smooth'});
 }
 function hapus(i){if(confirm('Hapus ini?')){data.splice(i,1);localStorage.setItem('tiara_kas',JSON.stringify(data));render();}}
 render();
