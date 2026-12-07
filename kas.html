@@ -90,8 +90,8 @@ function render(){
   document.getElementById('modal').innerText=rp(k);
   document.getElementById('untung').innerText=rp(m-k);
 }
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwFxAW15BJ9sIPL9vAHVOkLdw5WX3NSkzeI56JlOdz-9QtIeubJkJNYom45yE6Pct3R/exec";
-function tambah(){
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwJkOsq1rxydX1fhpBchuii7YZn4x2RZmuAfv0AKk7Rvr_qeReHyZjidy-Gei0MJVVu/exec";
+  function tambah(){
   let n=document.getElementById('nama').value, j=parseInt(document.getElementById('jumlah').value);
   if(!n||!j) return alert('Isi nama & jumlah dulu ya');
   let obj={tgl:document.getElementById('tgl').value,nama:n,jenis:document.getElementById('jenis').value,ket:document.getElementById('ket').value,jumlah:j};
