@@ -90,6 +90,7 @@ function render(){
   document.getElementById('modal').innerText=rp(k);
   document.getElementById('untung').innerText=rp(m-k);
 }
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwFxAW15BJ9sIPL9vAHVOkLdw5WX3NSkzeI56JlOdz-9QtIeubJkJNYom45yE6Pct3R/exec";
 function tambah(){
   let n=document.getElementById('nama').value, j=parseInt(document.getElementById('jumlah').value);
   if(!n||!j) return alert('Isi nama & jumlah dulu ya');
@@ -99,6 +100,7 @@ function tambah(){
   localStorage.setItem('tiara_kas',JSON.stringify(data));
   document.getElementById('nama').value='';document.getElementById('ket').value='';document.getElementById('jumlah').value='';
   render();
+  fetch(SCRIPT_URL, {method: 'POST', mode: 'no-cors', body: JSON.stringify(obj)});
 }
 function editData(i){
   let d=data[i];
