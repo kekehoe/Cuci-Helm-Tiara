@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://kekehoe.github.io/Cuci-Helm-Tiara/sitemap.xml
+Disallow: /kas.html
+Sitemap: https://cuci-helm-tiara.vercel.app/sitemap.xml
