@@ -93,8 +93,9 @@ function render(){
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwJkOsq1rxydX1fhpBchuii7YZn4x2RZmuAfv0AKk7Rvr_qeReHyZjidy-Gei0MJVVu/exec";
   function tambah(){
   let n=document.getElementById('nama').value, j=parseInt(document.getElementById('jumlah').value);
-  if(!n||!j) return alert('Isi nama & jumlah dulu ya');
-  let obj={tgl:document.getElementById('tgl').value,nama:n,jenis:document.getElementById('jenis').value,ket:document.getElementById('ket').value,jumlah:j};
+  if(!n||!j) return alert('Isi nama & jumlah dulu ya');let masuk = document.getElementById('jenis').value=='Masuk' ? j : 0;
+let keluar = document.getElementById('jenis').value=='Keluar' ? j : 0;
+let obj={tanggal:document.getElementById('tgl').value,nama:n,masuk:masuk,keluar:keluar,keterangan:document.getElementById('ket').value};
   if(editIndex>=0){ data[editIndex]=obj; editIndex=-1; document.getElementById('judulForm').innerText='+ Tambah Pelanggan / Modal'; document.getElementById('btnSimpan').innerText='SIMPAN & HITUNG OTOMATIS'; }
   else { data.unshift(obj); }
   localStorage.setItem('tiara_kas',JSON.stringify(data));
