@@ -170,10 +170,29 @@ h2{text-align:center;font-size:20px;margin:0 0 12px;color:#111}
   a[href*="wa.me"] { color: #000000 !important; }
 </style>
   <style>
-  div[style*="FFF8E1"] { background: #111111 !important; background-color: #111111 !important; border: 1px solid #D4AF37 !important; }
-  div[style*="fff8e1"] { background: #111111 !important; background-color: #111111 !important; }
-  h1, h2, h3, strong, b { color: #D4AF37 !important; }
-  p, span, li { color: #F5E6B8 !important; }
+  /* Kotak krem jadi hitam */
+  div[style*="FFF8E1"], div[style*="fff8e1"], div[style*="FFFFFF"], div[style*="ffffff"] {
+    background: #111111 !important;
+    background-color: #111111 !important;
+    border: 1px solid #D4AF37 !important;
+  }
+  /* Tulisan di dalam kotak jadi krem, biar kebaca di hitam */
+  div[style*="FFF8E1"] p, div[style*="FFF8E1"] span, div[style*="FFF8E1"] li,
+  div[style*="FFFFFF"] p, div[style*="FFFFFF"] span, div[style*="FFFFFF"] li {
+    color: #F5E6B8 !important;
+  }
+  /* Judul di dalam kotak jadi emas */
+  div[style*="FFF8E1"] strong, div[style*="FFF8E1"] b, div[style*="FFF8E1"] h3 {
+    color: #D4AF37 !important;
+  }
+  /* Tombol WA yang masih ijo jadi emas */
+  a[style*="0b6e4f"], a[href*="wa.me"] {
+    background: #D4AF37 !important;
+    background-color: #D4AF37 !important;
+    color: #000000 !important;
+  }
+  /* Maps biar nyambung, ga putih nyala */
+  iframe { border: 1px solid #D4AF37 !important; filter: grayscale(0.2) brightness(0.9) !important; }
 </style>
 </body>
   </html>
