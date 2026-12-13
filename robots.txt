@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /kas.html
-Sitemap: https://cuci-helm-tiara.vercel.app/sitemap.xml
+Sitemap: https://www.cucihelm.my.id/sitemap.xml
