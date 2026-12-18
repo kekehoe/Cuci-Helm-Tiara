@@ -2,35 +2,34 @@
 <html lang="id">
 <head>
   <style>
-  header, nav, .topbar {
-    background: #000000 !important;
-    background-color: #000000 !important;
-    border-bottom: 2px solid #D4AF37 !important;
-  }
-  header a, nav a {
-    color: #F5E6B8 !important;
-  }
-  header a:first-child, .logo {
-    color: #D4AF37 !important;
-  }
-    header nav a, .navbar a, nav a {
-  font-size: 16px !important;
-  font-weight: 600;
+  <style>
+header, nav, .topbar {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  border-bottom: 2px solid #D4AF37 !important;
 }
-    header nav a, .navbar a, nav a, .sidebar a {
+
+header a, nav a {
+  color: #F5E6B8 !important;
   text-decoration: none !important;
   border: none !important;
   border-bottom: none !important;
-  box-shadow: none !important;
 }
 
-header nav, .navbar, .sidebar, hr {
-  border: none !important;
-  border-bottom: none !important;
-  }
-
-header .logo, .logo, .brand {
+header a:first-child, .logo {
+  color: #D4AF37 !important;
   font-size: 22px !important;
+}
+
+header nav a, .navbar a, nav a {
+  font-size: 16px !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+header a::after, nav a::after, header a::before, nav a::before {
+  display: none !important;
+  content: none !important;
 }
 </style>
   
