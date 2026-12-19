@@ -11,9 +11,9 @@
 
 ## Harga
 - Half Face: mulai Rp30.000
-- Full Face: mulai Rp50.000
+- Full Face: mulai Rp35.000
 
 ## Halaman
 - [Beranda](https://www.cucihelm.my.id/)
-- [Harga](https://www.cucihelm.my.id/harga.html)
+- [Daftar Harga](https://www.cucihelm.my.id/harga.html)
 - [Tentang Kami](https://www.cucihelm.my.id/tentang-kami.html)
