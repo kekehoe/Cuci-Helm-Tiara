@@ -2,23 +2,6 @@
 <html lang="id">
 <head>
   <style>
-    body{
-  background:#FFF9F0;
-  color:#1A1A1A;
-}
-h1, h2, h3{
-  color:#1A1A1A;
-}
-p{
-  color:#3A3A3A;
-}
-a, button, .btn{
-  background:#1A1A1A;
-  color:#C9A227;
-}
-hr, .garis{
-  border-color:#EDE6D6;
-}
     .video-box { max-width: 320px; margin: 0 auto 18px; }
 .video-box iframe { width: 100%; height: 560px; border-radius: 18px; }
 header, nav, .topbar {
@@ -252,13 +235,22 @@ h2{text-align:center;font-size:20px;margin:0 0 12px;color:#111}
   }
   /* Maps biar nyambung, ga putih nyala */
   iframe { border: 1px solid #D4AF37 !important; filter: grayscale(0.2) brightness(0.9) !important; }
-.card *, .kotak *, .harga *{
-  color:#1A1A1A !important;
-}
-.card b, .card strong, .card h3{
-  color:#1A1A1A !important;
-}
-  </style>
- 
+</style>
+  <style>
+    a[href*="harga"] { color: #000000 !important; }
+  body, section, div, header, footer, nav { background: #000000 !important; background-color: #000000 !important; }
+  div { background: #111111 !important; background-color: #111111 !important; border-color: #D4AF37 !important; }
+  h1, h2, h3, strong, b { color: #D4AF37 !important; }
+  p, span, li, small { color: #F5E6B8 !important; }
+  a { color: #D4AF37 !important; }
+  a[href*="wa.me"], a[href*="maps"], a[href*="goo.gl"] {
+    background: #D4AF37 !important;
+    background-color: #D4AF37 !important;
+    color: #000000 !important;
+    border: none !important;
+  }
+  iframe { border: 1px solid #D4AF37 !important; }
+    nav a[href*="harga"] { color: #F5E6B8 !important; }
+</style>
 </body>
   </html>
