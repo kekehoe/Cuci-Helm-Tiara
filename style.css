@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#0A0A0A;color:#F5E6B8}
+nav{background:#000;border-bottom:2px solid #D4AF37;display:flex;align-items:center;gap:14px;padding:14px 16px;position:sticky;top:0;z-index:100}
+nav .logo img{display:block;border:none}
+nav .menu{display:flex;gap:16px;overflow-x:auto;white-space:nowrap}
+nav a{color:#F5E6B8;text-decoration:none;font-size:16px;font-weight:600}
+nav a.active{color:#fff;font-weight:800}
+.hero{max-width:800px;margin:0 auto;padding:20px 16px 30px}
+h1{font-size:28px;margin:16px 0 8px;line-height:1.25;text-align:center;color:#D4AF37}
+h2{text-align:center;font-size:20px;margin:0 0 12px;color:#D4AF37}
+.intro{color:#e5e5e5;text-align:center;max-width:700px;margin:0 auto 20px;line-height:1.6}
+p.subtitle{text-align:center;color:#ccc;margin:0 0 16px;font-size:15px}
+.box{background:#111;border:1px solid #D4AF37;border-radius:14px;padding:20px}
+.box img{width:100%;height:auto;border-radius:10px;display:block}
+.price-list{max-width:420px;margin:16px auto;background:#111;border-radius:14px;padding:6px 16px}
+.price-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px dashed #444}
+.price-row:last-child{border-bottom:none}
+.price-name{font-weight:700;color:#F5E6B8;font-size:17px}
+.price-val{font-weight:800;color:#D4AF37;font-size:17px;white-space:nowrap}
+.btn{display:block;text-align:center;background:#1F4D3A;color:#fff;font-weight:700;text-decoration:none;padding:15px;border-radius:999px;margin-top:18px;font-size:17px}
+footer{text-align:center;padding:20px 10px;font-size:13px;color:#D4AF37;line-height:1.6}
+.social{text-align:center;margin:40px 0}
+.social a{display:inline-block;background:#D9B45B;color:#000;padding:10px 18px;border-radius:12px;font-weight:bold;text-decoration:none;margin:5px}
+.wa-float{position:fixed;bottom:120px;right:20px;background:#1E5C3D;color:#fff;padding:14px 20px;border-radius:50px;font-weight:bold;text-decoration:none;z-index:9999;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+@media(max-width:640px){h1{font-size:24px}}
