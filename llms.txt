@@ -15,5 +15,5 @@
 
 ## Halaman
 - [Beranda](https://www.cucihelm.my.id/)
-- [Daftar Harga](https://www.cucihelm.my.id/harga.html)
-- [Tentang Kami](https://www.cucihelm.my.id/tentang-kami.html)
+- [Daftar Harga](https://www.cucihelm.my.id/harga)
+- [Tentang Kami](https://www.cucihelm.my.id/tentang-kami)
