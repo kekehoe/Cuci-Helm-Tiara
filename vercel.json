@@ -4,13 +4,13 @@
     {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "cucihelm.my.id" }],
-      "destination": "https://cucihelm.my.id/$1",
+      "destination": "https://www.cucihelm.my.id/$1",
       "permanent": true
     },
     {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "cuci-helm-tiara.vercel.app" }],
-      "destination": "https://cucihelm.my.id/$1",
+      "destination": "https://www.cucihelm.my.id/$1",
       "permanent": true
     }
   ],
