@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /kas.html
-Sitemap: https://www.cucihelm.my.id/sitemap.xml
+Sitemap: https://cucihelm.my.id/sitemap.xml
