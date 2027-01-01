@@ -19,12 +19,27 @@
       "permanent": true
     },
     {
+      "source": "/p/daftar-harga-cuci-helm-tiara-2026-mulai",
+      "destination": "/harga",
+      "permanent": true
+    },
+    {
       "source": "/p/galeri-cuci-helm-tiara.html",
       "destination": "/",
       "permanent": true
     },
     {
+      "source": "/p/galeri-cuci-helm-tiara",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/2026/07/quote-corner-satu-sudut-seribu-inspirasi.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/07/quote-corner-satu-sudut-seribu-inspirasi",
       "destination": "/",
       "permanent": true
     }
